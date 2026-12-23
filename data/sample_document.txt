@@ -1,0 +1,13 @@
+Generative AI is a branch of artificial intelligence that creates new content such as text, images, audio, video, and code.
+
+LangChain is a framework used to develop applications powered by Large Language Models (LLMs). It provides tools for prompt templates, chains, document loading, retrieval, and memory.
+
+Embeddings convert text into numerical vectors. They help computers understand semantic similarities between words, sentences, and documents.
+
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with language generation. It retrieves relevant information from documents and provides that context to an LLM to generate accurate answers.
+
+FAISS is a vector database library used for efficient similarity search. It stores and retrieves vector embeddings based on semantic similarity.
+
+FastAPI is a modern Python framework used to build fast REST APIs. It supports automatic API documentation and request validation using Pydantic.
+
+Groq provides fast LLM inference through its API. It helps developers build low-latency AI applications such as chatbots and RAG systems.

@@ -1,0 +1,8 @@
+Topic,Description,Category
+Generative AI,AI that generates new content,Artificial Intelligence
+LangChain,Framework for building LLM applications,Development
+Embeddings,Converts text into numerical vectors,Machine Learning
+RAG,Retrieves documents to generate grounded answers,AI Architecture
+FAISS,Library for vector similarity search,Vector Database
+FastAPI,Python framework for building REST APIs,Backend Development
+Groq,Platform for fast LLM inference,AI Infrastructure
