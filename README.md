@@ -115,3 +115,20 @@ http://127.0.0.1:8000/docs
 
 ## Conclusion
 This project demonstrates how to build a low-latency AI chatbot with document retrieval and expose it through a FastAPI backend.
+## Observations
+
+### 1. Why Groq is Used
+Groq provides fast LLM inference, which helps applications generate responses with low latency.
+
+### 2. Groq vs OpenAI Latency
+Groq uses specialized inference hardware to deliver fast responses. OpenAI also provides powerful language models, but response speed depends on the selected model and infrastructure.
+
+### 3. Benefits of API-First Architecture
+- Easy integration with frontend applications.
+- Reusable backend services.
+- Better scalability.
+- Easy testing through API endpoints.
+- Separation between frontend and backend.
+
+### 4. Project Conclusion
+This project demonstrates a document-based AI chatbot using Groq, LangChain, FAISS, embeddings, RAG, and FastAPI. It provides context-based answers through REST API endpoints.
